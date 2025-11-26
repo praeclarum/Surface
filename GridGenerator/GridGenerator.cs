@@ -17,8 +17,8 @@ namespace Surface.Tools
         const double smallDotRadius = 0.125 * inches;
         const double gridWidth = gridCols * cellSize;
         const double gridHeight = gridRows * cellSize;
-        const double marginY = 1.5 * inches;
-        const double marginX = 1.5 * inches;
+        const double marginY = (1.0 + 10.0/16.0) * inches;
+        const double marginX = (3.0 + 11.0/16.0) * inches;
         const double offsetX = (pageWidth - gridWidth - 2 * marginX) / 2.0;
         const double offsetY = (pageHeight - gridHeight - 2 * marginY) / 2.0;
 
